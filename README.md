@@ -1,8 +1,8 @@
 # SLINGSHOT ATLAS — 28 star systems, gravity-slingshot routes, scan-and-log discovery, 4 ship upgrade lines, solar storms and distress contracts
 
-[![make.fun](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/entry/best-space-exploration-game-20261204-1200)](https://make.fun/c/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/leaderboard/best-space-exploration-game-20261204-1200)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A space exploration game built around one rule: **gravity pays your fuel bill**.
 Routes that bend past a third star become gravity-slingshot lanes at 42% fuel
