@@ -1,37 +1,40 @@
-# SLINGSHOT ATLAS — 28 star systems, gravity-slingshot routes, scan-and-log discovery, 4 ship upgrade lines, solar storms and distress contracts
+# SLINGSHOT ATLAS — 28 star systems, gravity-slingshot CHAIN routes, solar storms, distress contracts, 4 upgrade lines, discovery atlas
 
-[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
-[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
-[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/mlzl1426/makefun-space-exploration/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
-A space exploration game built around one rule: **gravity pays your fuel bill**.
-Routes that bend past a third star become gravity-slingshot lanes at 42% fuel
-cost, so the cheapest way to the galactic rim is a chain of slingshots, not a
-straight burn. Plan the chain, watch fuel and oxygen, and come home rich.
+A space exploration game for the make.fun bounty. You captain a survey ship
+across 28 star systems. Routes that bend past intermediate stars chain their
+gravity: every slingshot cuts fuel and boosts scan finds, so the map rewards
+clever routing over brute-force jumps.
 
 ## How to play
 
-- **Star map**: click a star to preview the cheapest route (gold line, fuel per
-  hop). Cyan arcs are slingshot lanes. Press JUMP (or Enter) to fly the next hop.
-- **System view**: scan planets to reveal their site (ice mine, crystal field,
-  ancient ruins, bio world, alloy belt, derelict hulk, trade station, distress
-  beacon), then harvest, trade or rescue.
-- **Resources**: fuel and oxygen gate every decision; hull suffers in solar
-  storms. Cargo (ice, alloy, crystal, bio-samples, artifacts) sells at trade
-  stations and fills delivery contracts.
-- **Shipyard**: 4 upgrade lines × 4 tiers — Ion Engine, Deep Scanner, Cargo
-  Hold, Aegis Shield.
-- **Log & settle**: a codex of all 28 systems and your discovery log. Return to
-  Homeport to settle the expedition (score + cargo value + discovery/slingshot/
-  contract bonuses), then launch the next expedition with banked points.
-- Keys: 1–4 switch views, Enter jumps, S scans, C collects.
+- Click a star (or use arrow keys) to preview its slingshot chain route:
+  fuel cost, savings versus direct flight, scan multiplier, storm warnings.
+- Travel, then Scan to chart planets and sites and log discoveries.
+  Twelve wonders hide in the sector for the discovery atlas (press M).
+- Interact at sites: trade cargo, refuel, mine ore, loot ruins, rescue
+  distressed crews against contract deadlines.
+- A solar storm drifts across the sector and damages hulls it catches.
+- Return to Homeport to settle the expedition: survey data, wonders, cargo
+  and contracts pay out in credits. Spend them in the 4-line upgrade bay
+  (Engine, Hull, Scanner, Cargo, 3 tiers each), then fly further.
+- Win by charting all 28 systems and finding all 12 wonders.
+
+Keyboard: arrows pick a star, Enter travels, Space scans, R returns home,
+M toggles the discovery atlas. Mouse works everywhere too.
 
 ## Structure
 
-- `game/src/world.js` — seeded galaxy generation (28 systems, routes, slingshot detection)
-- `game/src/sim.js` — travel costs, Dijkstra route planning, scanning, events, contracts, upgrades, settlement
-- `game/src/render.js` — canvas drawing: star map, system view, shipyard, codex/log
-- `game/src/main.js` — input, keyboard, reproducible screenshot states
-
-Pure native JavaScript, no libraries, no network requests. Open
-`game/index.html` in a desktop browser to play.
+- `game/index.html` — page shell, HUD panels, upgrade bay
+- `game/src/config.js` — constants, site types, upgrade lines
+- `game/src/world.js` — sector generation (28 systems, wonders, storm)
+- `game/src/ship.js` — ship state and slingshot chain route maths
+- `game/src/events.js` — scanning, sites, contracts, settlement
+- `game/src/render.js` — star map, chain arcs, storm, atlas rendering
+- `game/src/ui.js` — HUD, contract board, ship log, upgrade bay
+- `game/src/shots.js` — deterministic screenshot presets
+- `game/src/main.js` — game loop and input
+- `main.ts` — hand-in program (copies game/ + screenshots/, writes dossier)
